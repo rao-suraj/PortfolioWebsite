@@ -10,7 +10,7 @@
   --sans: 'Inter', sans-serif;
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; } /* 48px sticky nav + 24px gap */
 body { background: var(--cream); color: var(--navy); font-family: var(--sans); }
 
 @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
