@@ -78,10 +78,10 @@ export default function App() {
           <section id="about">
             <Win title="readme.txt — Notepad" statusItems={['Ready', 'Ln 6, Col 14', 'INS']}>
               <p style={{ fontFamily: 'var(--sans)', fontSize: 15, lineHeight: 1.75, color: 'var(--navy)', marginBottom: 16 }}>
-                Experience in building scalable, high-performance applications, including IoT and fintech applications across domains such as fintech and healthcare. Working with technologies like Flutter, Express, Fiber, Kafka, Kubernetes, and Docker has helped me build high-quality, scalable systems.
+                Experienced in building scalable, high-performance distributed systems, such as IoT and fintech applications, across domains including fintech and healthcare. Working with technologies like Fiber, Kafka, Kubernetes, Docker, Express and Flutter.
               </p>
               <p style={{ fontFamily: 'var(--sans)', fontSize: 15, lineHeight: 1.75, color: 'var(--navy)' }}>
-                Built products including the IndusInd Money CRM and Findola Capital Mutual Fund App, Indvestment gaining experience in developing features used by thousands of users.
+                I have built products such as the IndusInd Money CRM, the Findola Capital Mutual Fund App, and Indvestment, gaining experience in developing features used by thousands of users.
               </p>
             </Win>
           </section>
