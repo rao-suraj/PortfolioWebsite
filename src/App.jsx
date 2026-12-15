@@ -52,7 +52,7 @@ export default function App() {
               Hi, I'm<br />_raosuraj.<span className="cursor"></span>
             </h1>
             <p className="hero-sub">
-              2 years of experience building full-stack apps and scalable backend systems.
+              2 years of experience building scalable backend systems and apps.
             </p>
             <div className="hero-btns">
               <a href="#work" className="btn-primary">▶ VIEW WORK</a>
