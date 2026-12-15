@@ -128,12 +128,13 @@ export default function App() {
             <Win title="changelog.md" statusItems={['Ln 1, Col 1', 'INS']}>
               <div className="exp-tree">
                 <div className="exp-entry">
-                  <div className="exp-main">├ v3.0 — Sep 2024–Present — Full Stack Developer @ Mindstack Technologies</div>
+                  <div className="exp-main">├ v3.0 — Sep 2024–Present — Software Developer Associate II @ Mindstack Technologies</div>
                   <div className="exp-lines">
-                    <div className="exp-line">│ ├ Designed and implemented CRM system for Reliance Security — project architecture, DB schema, user management, auth/authz, logging, and security</div>
-                    <div className="exp-line">│ ├ Contributed to Indvestment (smallcase-like investing platform) — built basket service (creation, listing, management) and broker execution service (multi-broker connections and order transactions)</div>                    <div className="exp-line">│ ├ Redesigned UI and led FP-to-BSE migration for Miles Mutual Fund App (v2) — eliminated legacy bottlenecks</div>
-                    <div className="exp-line">│ ├ Built External Funds module for Findola Capitals — improved user retention by 7% via MFCentral + Razorpay</div>
-                    <div className="exp-line">│ └ Improved KYC onboarding completion by 20% using Firebase Analytics and Microsoft Clarity</div>
+                    <div className="exp-line">│ ├ Designed and built a broker integration package in Go that abstracts 10 broker APIs behind a unified interface, simplifying broker connectivity and reducing integration complexity.</div>
+                    <div className="exp-line">│ ├ Built a payment package integrating the Cashfree payment gateway and developed a payment service to manage payment transactions and their lifecycle within the platform.</div>
+                    <div className="exp-line">│ ├ Integrated Microsoft Graph API webhooks for the IndusInd Money CRM, enabling automated email-based ticket creation and threaded reply handling, reducing manual effort in query creation</div>
+                    <div className="exp-line">│ ├ Reduced operational costs and improved system efficiency by redesigning the UI and owning FP-to-BSE migration for Miles Mutual Fund App (v2) PlayStore, eliminating legacy bottlenecks and enhancing platform stability.</div>
+                    <div className="exp-line">│ └ Identified and resolved bottlenecks in the KYC process for Findola Capitals, improving user onboarding completion by 20% by implementing Firebase Analytics and Microsoft Clarity for behavioral tracking and optimization.</div>
                   </div>
                 </div>
                 <div className="exp-entry">
