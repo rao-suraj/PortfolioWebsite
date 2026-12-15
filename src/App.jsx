@@ -17,7 +17,7 @@ export default function App() {
 
   function confirmResume() {
     setShowDialog(false);
-    window.open('https://drive.google.com/file/d/16wR6lMgIpZm94vgnempekDKx7FGv5men/view?usp=sharing', '_blank');
+    window.open('https://drive.google.com/file/d/1Fb8fHs0PhMaNrPdTfkO_t14OeSgyWMEH/view?usp=sharing', '_blank');
   }
 
   function handleClear() {
