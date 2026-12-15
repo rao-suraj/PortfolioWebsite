@@ -17,7 +17,7 @@ export default function App() {
 
   function confirmResume() {
     setShowDialog(false);
-    window.open('https://drive.google.com/file/d/16wR6lMgIpZm94vgnempekDKx7FGv5men/view?usp=sharing', '_blank');
+    window.open('https://drive.google.com/file/d/1Fb8fHs0PhMaNrPdTfkO_t14OeSgyWMEH/view?usp=sharing', '_blank');
   }
 
   function handleClear() {
@@ -52,7 +52,7 @@ export default function App() {
               Hi, I'm<br />_raosuraj.<span className="cursor"></span>
             </h1>
             <p className="hero-sub">
-              2 years of experience building full-stack apps and scalable backend systems.
+              2 years of experience building scalable backend systems and apps.
             </p>
             <div className="hero-btns">
               <a href="#work" className="btn-primary">▶ VIEW WORK</a>
@@ -76,18 +76,18 @@ export default function App() {
         <div className="sections">
 
           <section id="about">
-            <Win title="readme.txt — Notepad" statusItems={['Ready', 'Ln 6, Col 14', 'INS']}>
+            <Win title="readme.txt" statusItems={['Ready', 'Ln 6, Col 14', 'INS']}>
               <p style={{ fontFamily: 'var(--sans)', fontSize: 15, lineHeight: 1.75, color: 'var(--navy)', marginBottom: 16 }}>
-                Experience in building scalable, high-performance applications, including IoT and fintech applications across domains such as fintech and healthcare. Working with technologies like Flutter, Express, Fiber, Kafka, Kubernetes, and Docker has helped me build high-quality, scalable systems.
+                Experienced in building scalable, high-performance distributed systems, such as IoT and fintech applications, across domains including fintech and healthcare. Working with technologies like Fiber, Kafka, Kubernetes, Docker, Node.js and Flutter.
               </p>
               <p style={{ fontFamily: 'var(--sans)', fontSize: 15, lineHeight: 1.75, color: 'var(--navy)' }}>
-                Built products including the IndusInd Money CRM and Findola Capital Mutual Fund App, Indvestment gaining experience in developing features used by thousands of users.
+                I have built products such as the IndusInd Money CRM, the Findola Capital Mutual Fund App, and Indvestment, gaining experience in developing features used by thousands of users.
               </p>
             </Win>
           </section>
 
           <section id="skills">
-            <Win title="Toolbox" statusItems={['19 items', 'Ready']}>
+            <Win title="toolbox.dll" statusItems={['14 items', 'Ready']}>
               <div className="skills-grid">
                 {Object.entries(skillIcons).map(([name, svg]) => (
                   <div key={name} className="skill-icon">
@@ -100,7 +100,7 @@ export default function App() {
           </section>
 
           <section id="work">
-            <Win title="Folder — selected.project" statusItems={['4 objects', 'Ready']}>
+            <Win title="projects.zip" statusItems={['3 objects', 'Ready']}>
               <div className="projects-grid">
                 <ProjectCard
                   title="ChatIt"
@@ -120,13 +120,6 @@ export default function App() {
                   shipped={true}
                   live="https://tasklistagent.raosuraj.com/"
                 />
-                <ProjectCard
-                  title="aggriai"
-                  desc="AI news aggregator that ingests daily RSS feeds, clusters duplicate coverage of the same event, scores each story for trustworthiness (source tier + corroboration + AI sanity check), and ranks a neutral top-20 with AI-generated summaries. NestJS + TypeORM (MySQL) backend built around a Scheduler → Ingestion → Clustering → Scoring → Ranking → Summarization → DB → API pipeline."
-                  shipped={true}
-                  live="https://aggriai.raosuraj.com/"
-                  git="https://github.com/rao-suraj/aggri-ai-frontend"
-                />
               </div>
             </Win>
           </section>
@@ -135,12 +128,13 @@ export default function App() {
             <Win title="changelog.md" statusItems={['Ln 1, Col 1', 'INS']}>
               <div className="exp-tree">
                 <div className="exp-entry">
-                  <div className="exp-main">├ v3.0 — Sep 2024–Present — Full Stack Developer @ Mindstack Technologies</div>
+                  <div className="exp-main">├ v3.0 — Sep 2024–Present — Software Developer Associate II @ Mindstack Technologies</div>
                   <div className="exp-lines">
-                    <div className="exp-line">│ ├ Designed and implemented CRM system for Reliance Security — project architecture, DB schema, user management, auth/authz, logging, and security</div>
-                    <div className="exp-line">│ ├ Contributed to Indvestment (smallcase-like investing platform) — built basket service (creation, listing, management) and broker execution service (multi-broker connections and order transactions)</div>                    <div className="exp-line">│ ├ Redesigned UI and led FP-to-BSE migration for Miles Mutual Fund App (v2) — eliminated legacy bottlenecks</div>
-                    <div className="exp-line">│ ├ Built External Funds module for Findola Capitals — improved user retention by 7% via MFCentral + Razorpay</div>
-                    <div className="exp-line">│ └ Improved KYC onboarding completion by 20% using Firebase Analytics and Microsoft Clarity</div>
+                    <div className="exp-line">│ ├ Designed and built a broker integration package in Go that abstracts 10 broker APIs behind a unified interface, simplifying broker connectivity and reducing integration complexity.</div>
+                    <div className="exp-line">│ ├ Built a payment package integrating the Cashfree payment gateway and developed a payment service to manage payment transactions and their lifecycle within the platform.</div>
+                    <div className="exp-line">│ ├ Integrated Microsoft Graph API webhooks for the IndusInd Money CRM, enabling automated email-based ticket creation and threaded reply handling, reducing manual effort in query creation</div>
+                    <div className="exp-line">│ ├ Reduced operational costs and improved system efficiency by redesigning the UI and owning FP-to-BSE migration for Miles Mutual Fund App (v2) PlayStore, eliminating legacy bottlenecks and enhancing platform stability.</div>
+                    <div className="exp-line">│ └ Identified and resolved bottlenecks in the KYC process for Findola Capitals, improving user onboarding completion by 20% by implementing Firebase Analytics and Microsoft Clarity for behavioral tracking and optimization.</div>
                   </div>
                 </div>
                 <div className="exp-entry">
