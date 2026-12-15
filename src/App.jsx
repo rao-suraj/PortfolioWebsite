@@ -78,7 +78,7 @@ export default function App() {
           <section id="about">
             <Win title="readme.txt — Notepad" statusItems={['Ready', 'Ln 6, Col 14', 'INS']}>
               <p style={{ fontFamily: 'var(--sans)', fontSize: 15, lineHeight: 1.75, color: 'var(--navy)', marginBottom: 16 }}>
-                Experienced in building scalable, high-performance distributed systems, such as IoT and fintech applications, across domains including fintech and healthcare. Working with technologies like Fiber, Kafka, Kubernetes, Docker, Express and Flutter.
+                Experienced in building scalable, high-performance distributed systems, such as IoT and fintech applications, across domains including fintech and healthcare. Working with technologies like Fiber, Kafka, Kubernetes, Docker, Node.js and Flutter.
               </p>
               <p style={{ fontFamily: 'var(--sans)', fontSize: 15, lineHeight: 1.75, color: 'var(--navy)' }}>
                 I have built products such as the IndusInd Money CRM, the Findola Capital Mutual Fund App, and Indvestment, gaining experience in developing features used by thousands of users.
@@ -87,7 +87,7 @@ export default function App() {
           </section>
 
           <section id="skills">
-            <Win title="Toolbox" statusItems={['13 items', 'Ready']}>
+            <Win title="Toolbox" statusItems={['14 items', 'Ready']}>
               <div className="skills-grid">
                 {Object.entries(skillIcons).map(([name, svg]) => (
                   <div key={name} className="skill-icon">

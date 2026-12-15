@@ -1,4 +1,68 @@
 export const skillIcons = {
+  FIBER: (
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
+      <polygon points="27,6 14,26 23,26 20,42 34,20 25,20" fill="#F0B040" stroke="#2D3142" strokeWidth="1.8" strokeLinejoin="round" />
+      <line x1="8" y1="14" x2="16" y2="14" stroke="#2D3142" strokeWidth="1.8" strokeLinecap="round" />
+      <line x1="6" y1="20" x2="13" y2="20" stroke="#2D3142" strokeWidth="1.8" strokeLinecap="round" />
+      <line x1="34" y1="30" x2="42" y2="30" stroke="#2D3142" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  ),
+  NODE: (
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
+      <polygon points="24,8 40,18 40,34 24,44 8,34 8,18" fill="#F0B040" stroke="#2D3142" strokeWidth="1.8" />
+      <text x="24" y="30" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="10" fill="#2D3142">NODE</text>
+    </svg>
+  ),
+  GO: (
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
+      <line x1="6" y1="18" x2="16" y2="18" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
+      <line x1="4" y1="24" x2="14" y2="24" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
+      <line x1="6" y1="30" x2="16" y2="30" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
+      <text x="31" y="30" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="16" fill="#2D3142">GO</text>
+    </svg>
+  ),
+  TS: (
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
+      <text x="24" y="32" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="18" fill="#2D3142">TS</text>
+      <rect x="2" y="2" width="8" height="8" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
+    </svg>
+  ),
+  DOCKER: (
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
+      <rect x="20" y="10" width="9" height="9" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
+      <rect x="10" y="21" width="9" height="9" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
+      <rect x="20" y="21" width="9" height="9" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
+      <rect x="30" y="21" width="9" height="9" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
+      <path d="M6 36 Q12 32 18 36 Q24 40 30 36 Q36 32 42 36" stroke="#2D3142" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+    </svg>
+  ),
+  KAFKA: (
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
+      <circle cx="11" cy="24" r="4" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
+      <rect x="19" y="9" width="20" height="7" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
+      <rect x="19" y="20.5" width="20" height="7" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
+      <rect x="19" y="32" width="20" height="7" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
+      <path d="M15 24 L19 12.5" stroke="#2D3142" strokeWidth="1.5" />
+      <path d="M15 24 L19 24" stroke="#2D3142" strokeWidth="1.5" />
+      <path d="M15 24 L19 35.5" stroke="#2D3142" strokeWidth="1.5" />
+    </svg>
+  ),
+  CPP: (
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
+      <text x="13" y="30" fontFamily="JetBrains Mono" fontWeight="700" fontSize="16" fill="#2D3142">C</text>
+      <line x1="30" y1="18" x2="30" y2="30" stroke="#2D3142" strokeWidth="2.2" strokeLinecap="round" />
+      <line x1="24" y1="24" x2="36" y2="24" stroke="#2D3142" strokeWidth="2.2" strokeLinecap="round" />
+      <line x1="36" y1="18" x2="36" y2="30" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
+      <line x1="30" y1="24" x2="42" y2="24" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
+    </svg>
+  ),
   FLUTTER: (
     <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
@@ -17,16 +81,6 @@ export const skillIcons = {
       <text x="25" y="28" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="9" fill="#2D3142">DART</text>
     </svg>
   ),
-  CPP: (
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
-      <text x="13" y="30" fontFamily="JetBrains Mono" fontWeight="700" fontSize="16" fill="#2D3142">C</text>
-      <line x1="30" y1="18" x2="30" y2="30" stroke="#2D3142" strokeWidth="2.2" strokeLinecap="round" />
-      <line x1="24" y1="24" x2="36" y2="24" stroke="#2D3142" strokeWidth="2.2" strokeLinecap="round" />
-      <line x1="36" y1="18" x2="36" y2="30" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
-      <line x1="30" y1="24" x2="42" y2="24" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
-    </svg>
-  ),
   GIT: (
     <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
@@ -43,22 +97,6 @@ export const skillIcons = {
       <ellipse cx="24" cy="14" rx="14" ry="6" fill="#F0B040" stroke="#2D3142" strokeWidth="1.8" />
       <path d="M10 14 L10 26 Q10 32 24 32 Q38 32 38 26 L38 14" stroke="#2D3142" strokeWidth="1.8" fill="none" />
       <ellipse cx="24" cy="26" rx="14" ry="6" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.8" />
-    </svg>
-  ),
-  EXPRESS: (
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
-      <text x="24" y="22" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="10" fill="#2D3142">EX</text>
-      <line x1="8" y1="28" x2="40" y2="28" stroke="#2D3142" strokeWidth="1.8" strokeLinecap="round" />
-      <line x1="8" y1="33" x2="30" y2="33" stroke="#F0B040" strokeWidth="1.8" strokeLinecap="round" />
-      <line x1="8" y1="38" x2="22" y2="38" stroke="#2D3142" strokeWidth="1.8" strokeLinecap="round" />
-    </svg>
-  ),
-  NODE: (
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
-      <polygon points="24,8 40,18 40,34 24,44 8,34 8,18" fill="#F0B040" stroke="#2D3142" strokeWidth="1.8" />
-      <text x="24" y="30" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="10" fill="#2D3142">NODE</text>
     </svg>
   ),
   NESTJS: (
@@ -125,37 +163,6 @@ export const skillIcons = {
   //     <text x="33" y="33" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="7" fill="#2D3142">RAG</text>
   //   </svg>
   // ),
-  GO: (
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
-      <line x1="6" y1="18" x2="16" y2="18" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
-      <line x1="4" y1="24" x2="14" y2="24" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
-      <line x1="6" y1="30" x2="16" y2="30" stroke="#F0B040" strokeWidth="2.2" strokeLinecap="round" />
-      <text x="31" y="30" textAnchor="middle" fontFamily="JetBrains Mono" fontWeight="700" fontSize="16" fill="#2D3142">GO</text>
-    </svg>
-  ),
-  DOCKER: (
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
-      <rect x="20" y="10" width="9" height="9" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
-      <rect x="10" y="21" width="9" height="9" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
-      <rect x="20" y="21" width="9" height="9" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
-      <rect x="30" y="21" width="9" height="9" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
-      <path d="M6 36 Q12 32 18 36 Q24 40 30 36 Q36 32 42 36" stroke="#2D3142" strokeWidth="1.8" fill="none" strokeLinecap="round" />
-    </svg>
-  ),
-  KAFKA: (
-    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
-      <circle cx="11" cy="24" r="4" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
-      <rect x="19" y="9" width="20" height="7" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
-      <rect x="19" y="20.5" width="20" height="7" fill="#F0B040" stroke="#2D3142" strokeWidth="1.5" />
-      <rect x="19" y="32" width="20" height="7" fill="#FAF6ED" stroke="#2D3142" strokeWidth="1.5" />
-      <path d="M15 24 L19 12.5" stroke="#2D3142" strokeWidth="1.5" />
-      <path d="M15 24 L19 24" stroke="#2D3142" strokeWidth="1.5" />
-      <path d="M15 24 L19 35.5" stroke="#2D3142" strokeWidth="1.5" />
-    </svg>
-  ),
   KUBERNETES: (
     <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
       <rect x="2" y="2" width="44" height="44" fill="#FAF6ED" stroke="#2D3142" strokeWidth="2" />
