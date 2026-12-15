@@ -76,7 +76,7 @@ export default function App() {
         <div className="sections">
 
           <section id="about">
-            <Win title="readme.txt — Notepad" statusItems={['Ready', 'Ln 6, Col 14', 'INS']}>
+            <Win title="readme.txt" statusItems={['Ready', 'Ln 6, Col 14', 'INS']}>
               <p style={{ fontFamily: 'var(--sans)', fontSize: 15, lineHeight: 1.75, color: 'var(--navy)', marginBottom: 16 }}>
                 Experienced in building scalable, high-performance distributed systems, such as IoT and fintech applications, across domains including fintech and healthcare. Working with technologies like Fiber, Kafka, Kubernetes, Docker, Node.js and Flutter.
               </p>
@@ -87,7 +87,7 @@ export default function App() {
           </section>
 
           <section id="skills">
-            <Win title="Toolbox" statusItems={['14 items', 'Ready']}>
+            <Win title="toolbox.dll" statusItems={['14 items', 'Ready']}>
               <div className="skills-grid">
                 {Object.entries(skillIcons).map(([name, svg]) => (
                   <div key={name} className="skill-icon">
@@ -100,7 +100,7 @@ export default function App() {
           </section>
 
           <section id="work">
-            <Win title="Folder — selected.project" statusItems={['3 objects', 'Ready']}>
+            <Win title="projects.zip" statusItems={['3 objects', 'Ready']}>
               <div className="projects-grid">
                 <ProjectCard
                   title="ChatIt"
