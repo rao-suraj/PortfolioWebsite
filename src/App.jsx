@@ -100,7 +100,7 @@ export default function App() {
           </section>
 
           <section id="work">
-            <Win title="Folder — selected.project" statusItems={['4 objects', 'Ready']}>
+            <Win title="Folder — selected.project" statusItems={['3 objects', 'Ready']}>
               <div className="projects-grid">
                 <ProjectCard
                   title="ChatIt"
@@ -119,13 +119,6 @@ export default function App() {
                   desc="Multi-agent AI system that transforms project requirements into actionable task plans using CrewAI. Features WebSocket real-time streaming, structured validation, and guardrails for production-safe outputs."
                   shipped={true}
                   live="https://tasklistagent.raosuraj.com/"
-                />
-                <ProjectCard
-                  title="aggriai"
-                  desc="AI news aggregator that ingests daily RSS feeds, clusters duplicate coverage of the same event, scores each story for trustworthiness (source tier + corroboration + AI sanity check), and ranks a neutral top-20 with AI-generated summaries. NestJS + TypeORM (MySQL) backend built around a Scheduler → Ingestion → Clustering → Scoring → Ranking → Summarization → DB → API pipeline."
-                  shipped={true}
-                  live="https://aggriai.raosuraj.com/"
-                  git="https://github.com/rao-suraj/aggri-ai-frontend"
                 />
               </div>
             </Win>
