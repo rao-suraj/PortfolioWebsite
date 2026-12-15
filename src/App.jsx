@@ -87,7 +87,7 @@ export default function App() {
           </section>
 
           <section id="skills">
-            <Win title="Toolbox" statusItems={['19 items', 'Ready']}>
+            <Win title="Toolbox" statusItems={['13 items', 'Ready']}>
               <div className="skills-grid">
                 {Object.entries(skillIcons).map(([name, svg]) => (
                   <div key={name} className="skill-icon">
